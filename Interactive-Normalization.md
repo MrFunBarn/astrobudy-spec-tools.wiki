@@ -4,10 +4,26 @@ The interface is a simple plot of the original data, with the fit over layed and
  
 ![Basic-Matplotlib-Window] (https://github.com/MrFunBarn/chiron-spec-tools/blob/master/Sample-matplotlib-window.png)
 
-Interactive norm is a modal editor (not unlike vim or emacs). the above images shows a sample in the edit-fit-points mode. During Interactive normalization, you can build an initial fit, edit a previously determined fit, trim bad portions of the spectra, and navigate between all the orders/bands. The orders can be fit in any order that you choose and you can leave as many orders unfit as you desire.
+Interactive norm is a modal editor (not unlike vim or emacs). the above images shows a sample in the edit-fit-points mode. During Interactive normalization, you can build an initial fit, edit a previously determined fit, trim bad portions of the spectra, and navigate between all the orders/bands. The orders can be fit in any order that you choose and you can leave as many orders unfit as you desire. Your porgress is saved every time you mak/change a fit, trim the data or edit the trim region, and anytime to move to another order. You can quit normalization and pick-up where you left off at any time and if something happens while your normalizing the data, the frequent saves prevent you from loosing your work.
 
 ## The Matplotlib Window  
 
 ## Key Bindings  
+
+The Key bindings are case-sensative ( I know that sucks but there are only so many keys on a Key board)
+- T - Define a section of data to trim.
+- C - Capital C to clear all the fit points and trim regions for the current order.
+- q - Leave trim or edit fit mode and return to navigation mode.
+- Q - Leave interactive normalization. 
+- l - Fit a cubic spline to the selected points.
+- e - Edit a previously determined fit.
+- n, up arrow, right arrow - Move to the next order up(in number).
+- b, down arrow, left arrow - Move to the next order down(in number).
+- w - Save you progress(not usually need as interactive norm autosaves at critical junctures).
+- m - Display the data smoothed the with a 3px box car (doesn't affect the actual data).
+- M -Turn off Smooth display for the current order.
+- A - Add a point to the fit.
+- D - Delete the currently selected point from the fit.  
+
 
 ## Modes  
