@@ -27,3 +27,12 @@ The Key bindings are case-sensative ( I know that sucks but there are only so ma
 
 
 ## Modes  
+
+## Typical Work Flow  
+
+
+1 Open the spectra to normalize.
+2 You will be in Pick Points/Browse mode. Navigate to the order you wish to start normalizing and start finding a fit by clicking where you want fit points to be lq ocated.
+3 Once you have selected points create the actual fit by hiting l. The mode will now be Fitted/Browse.
+4 If you want to edit any of the fit point locations, hit e to enter edit fit ponts. Once your happy with the fit, press q to return to Fitted/Browse.
+5 Once all orders are normalized, press Q to save and quit.
