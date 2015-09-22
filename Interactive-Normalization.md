@@ -36,3 +36,7 @@ The Key bindings are case-sensative ( I know that sucks but there are only so ma
 3. Once you have selected points create the actual fit by hiting l. The mode will now be Fitted/Browse.
 4. If you want to edit any of the fit point locations, hit e to enter edit fit ponts. Once your happy with the fit, press q to return to Fitted/Browse.
 5. Once all orders are normalized, press Q to save and quit.
+
+## Trouble Shooting  
+
+If your struggling to get a fit point to move where you want it to while editing a fit, a solution may be to delete the point and add a new one back in where you wanted the orginal point to go.
