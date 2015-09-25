@@ -1,16 +1,16 @@
 # Interactive Normalization  
 
-The interface is a simple plot of the original data, with the fit over layed and a preview of the normalized data. The points chossen to represent the continum level are also shown.
+The interface is a simple plot of the original data, with the fit over-plotted and a preview of the normalized data. The points chosen to represent the continuum level are also shown.
  
 ![Basic-Matplotlib-Window] (https://github.com/MrFunBarn/chiron-spec-tools/blob/master/Sample-matplotlib-window.png)
 
-Interactive norm is a modal editor (not unlike vim or emacs). the above images shows a sample in the edit-fit-points mode. During Interactive normalization, you can build an initial fit, edit a previously determined fit, trim bad portions of the spectra, and navigate between all the orders/bands. The orders can be fit in any order that you choose and you can leave as many orders unfit as you desire. Your porgress is saved every time you mak/change a fit, trim the data or edit the trim region, and anytime to move to another order. You can quit normalization and pick-up where you left off at any time and if something happens while your normalizing the data, the frequent saves prevent you from loosing your work.
+Interactive norm is a modal editor (not unlike vim or emacs). the above images shows a sample in the edit-fit-points mode. During Interactive normalization, you can build an initial fit, edit a previously determined fit, trim bad portions of the spectra, and navigate between all the orders/bands. The orders can be fit in any order that you choose and you can leave as many orders unfit as you desire. Your progress is saved every time you make/change a fit, trim the data or edit the trim region, and anytime to move to another order. You can quit normalization and pick-up where you left off at any time and if something happens while your normalizing the data, the frequent saves prevent you from loosing your work.
 
 ## The Matplotlib Window  
 
 ## Key Bindings  
 
-The Key bindings are case-sensative ( I know that sucks but there are only so many keys on a Key board)
+The Key bindings are case-sensitive ( I know that sucks but there are only so many keys on a Key board)
 - T - Define a section of data to trim.
 - C - Capital C to clear all the fit points and trim regions for the current order.
 - q - Leave trim or edit fit mode and return to navigation mode.
@@ -19,15 +19,17 @@ The Key bindings are case-sensative ( I know that sucks but there are only so ma
 - e - Edit a previously determined fit.
 - up arrow, right arrow - Move to the next order up(in number).
 - down arrow, left arrow - Move to the next order down(in number).
-- w - Save you progress(not usually need as interactive norm autosaves at critical junctures).
+- w - Save you progress(not usually need as interactive norm auto-saves at critical junctures).
 - m - Display the data smoothed the with a 3px box car (doesn't affect the actual data).
 - M -Turn off Smooth display for the current order.
-- A - Add a point to the fit.
-- D - Delete the currently selected point from the fit.
+- A - (edit fit mode) Add a point to the fit at the location of the mouse when A is pressed.
+- D - (edit fit mode) Delete the currently selected point from the fit.
 - r - show a fitting guide if supplied.
 - R - adjust the scaling of fighting guide.  
 - u - (editing modes only) move up by 0.5%. This is a smaller step than an arrow key movement.
-- n - (editing modes only) move down by 0.5%. This is a smaller step than an arrow key movement.  
+- n - (editing modes only) move down by 0.5%. This is a smaller step than an arrow key movement. 
+- Ctrl - (edit fit mode) move one fit point right.
+- Alt - (edit fit mode) move one fit point left. 
 
 
 ## Modes  
@@ -36,11 +38,11 @@ The Key bindings are case-sensative ( I know that sucks but there are only so ma
 
 
 1. Open the spectra to normalize.
-2. You will be in Pick Points/Browse mode. Navigate to the order you wish to start normalizing and start finding a fit by clicking where you want fit points to be lq ocated.
-3. Once you have selected points create the actual fit by hiting l. The mode will now be Fitted/Browse.
-4. If you want to edit any of the fit point locations, hit e to enter edit fit ponts. Once your happy with the fit, press q to return to Fitted/Browse.
+2. You will be in Pick Points/Browse mode. Navigate to the order you wish to start normalizing and start finding a fit by clicking where you want fit points to be located.
+3. Once you have selected points create the actual fit by hitting l. The mode will now be Fitted/Browse.
+4. If you want to edit any of the fit point locations, hit e to enter edit fit points. Once your happy with the fit, press q to return to Fitted/Browse.
 5. Once all orders are normalized, press Q to save and quit.
 
 ## Trouble Shooting  
 
-If your struggling to get a fit point to move where you want it to while editing a fit, a solution may be to delete the point and add a new one back in where you wanted the orginal point to go.
+If your struggling to get a fit point to move where you want it to while editing a fit, a solution may be to delete the point and add a new one back in where you wanted the original point to go.
