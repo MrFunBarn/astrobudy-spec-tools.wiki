@@ -17,8 +17,12 @@ The Key bindings are case-sensitive ( I know that sucks but there are only so ma
 - Q - Leave interactive normalization. 
 - l - Fit a cubic spline to the selected points.
 - e - Edit a previously determined fit.
-- up arrow, right arrow - Move to the next order up(in number).
-- down arrow, left arrow - Move to the next order down(in number).
+- up arrow, right arrow - (browse modes) Move to the next order up.
+- down arrow, left arrow - (browse modes) Move to the next order down.
+- up arrow, down arrow - (editing modes) Move up/down by 5%.
+- left/right arrow - (edit fit mode) Move point left/right one pixel.
+- u - (editing modes only) move up by 0.5%. This is a smaller step than an arrow key movement.
+- n - (editing modes only) move down by 0.5%. This is a smaller step than an arrow key movement. 
 - w - Save you progress(not usually need as interactive norm auto-saves at critical junctures).
 - m - Display the data smoothed the with a 3px box car (doesn't affect the actual data).
 - M -Turn off Smooth display for the current order.
@@ -26,8 +30,6 @@ The Key bindings are case-sensitive ( I know that sucks but there are only so ma
 - D - (edit fit mode) Delete the currently selected point from the fit.
 - r - show a fitting guide if supplied.
 - R - adjust the scaling of fighting guide.  
-- u - (editing modes only) move up by 0.5%. This is a smaller step than an arrow key movement.
-- n - (editing modes only) move down by 0.5%. This is a smaller step than an arrow key movement. 
 - Ctrl - (edit fit mode) move one fit point right.
 - Alt - (edit fit mode) move one fit point left. 
 
