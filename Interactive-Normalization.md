@@ -11,7 +11,7 @@ Interactive norm is a modal editor (not unlike vim or emacs). the above images s
 ## Key Bindings  
 
 The Key bindings are case-sensitive ( I know that sucks but there are only so many keys on a Key board)
-- T - Define a section of data to trim.
+- T - Enters trim mode from pick points/browse mode or enter delete trim section if your in edit fit mode.
 - C - Capital C to clear all the fit points and trim regions for the current order.
 - q - Leave trim or edit fit mode and return to navigation mode.
 - Q - Leave interactive normalization. 
