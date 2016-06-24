@@ -37,11 +37,15 @@ The Key bindings are case-sensitive ( I know that sucks but there are only so ma
 ## Modes  
 
 ### Pick Points/Browse
-### Fitted/Browse
-### Editing Fit
-### Trimming
-### Editing Fit Points -> Del-Trim
-
+This is the mode that your in when starting a new normalization or if you've cleared all the fit data. Clicking in the plot window will add a fit point at the location of the  mouse click.
+### Fitted/Browse (l)
+This is the mode your in once you've defined fit points and fit those points (l). 
+### Editing Fit (e)
+This mode can only be accessed once a fit has been calculated for the current order/band. Once in this mode you can select fit points and move the points to adjust the fit.
+### Trimming (T)
+Can only be accessed from Pick Points/Brows mode. Here you can define a trim region by clicking on left and right bounds of the region that you want to trim. Once a trim region is defined, your put back into Pick Points/Browse mode. If you want to define another trim region you just enter trim mode again and select another region.
+### Editing Fit Points -> Del-Trim (T)
+Can only be accessed from editing fit mode. You can click on a trim region and the trim region is deleted (i.e. the data in the region is restored.
 ## Typical Work Flow  
 
 
