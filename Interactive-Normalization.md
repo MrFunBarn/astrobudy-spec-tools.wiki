@@ -36,6 +36,12 @@ The Key bindings are case-sensitive ( I know that sucks but there are only so ma
 
 ## Modes  
 
+### Pick Points/Browse
+### Fitted/Browse
+### Editing Fit
+### Trimming
+### Editing Fit Points -> Del-Trim
+
 ## Typical Work Flow  
 
 
